@@ -1,13 +1,13 @@
 {
   "name": "Bastion Breaker: Reverse Siege",
   "package": "app.jemangr.reversesiege",
-  "version": "2.0.1",
-  "version_code": 20001,
-  "release_date": "2026-11-24",
+  "version": "2.1.0",
+  "version_code": 20100,
+  "release_date": "2026-11-28",
   "author": "Giannis",
   "website": "https://jemangr.app",
   "download_apk_url": "https://github.com/jemangr/reverse-siege-releases/releases/latest/download/reverse-siege.apk",
   "releases_url": "https://github.com/jemangr/reverse-siege-releases/releases",
-  "release_notes_el": "Έκδοση v2.0.1: 🛡️ Νέο επιβλητικό εραλδικό εικονίδιο εφαρμογής (σφυρηλατημένος πολιορκητικός κριός από ατσάλι & σκαλιστό μπρούντζο), ανανεωμένα assets και διορθώσεις.",
-  "release_notes_en": "Version v2.0.1: 🛡️ Sleek new heraldic app icon (chiseled forged steel ram with hammered bronze horns), refreshed visual assets and optimizations."
+  "release_notes_el": "Έκδοση v2.0.2: 💥 Οπτικά στάδια φθοράς πυλών (crack decals & dust blast), Τακτική Δολιοφθορά Εισβολής (Sabotage Rewarded Ad) και 3-Σεντούκια Λαφύρων Νίκης.",
+  "release_notes_en": "Version v2.0.2: 💥 Visual gate destruction stages (crack decals & dust blast), Pre-Assault Infiltration Sabotage (Rewarded Ad), and 3-Chest Victory Spoils Vault."
 }
